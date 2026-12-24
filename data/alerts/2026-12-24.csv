@@ -1,0 +1,13 @@
+date,code,name,industry,market,first_time,first_price,last_price,last_chg,vol_lots,vol_x,proj_x,watch,peers,still_hit,tpl,rs,group_rank,locked,lock_since,rev_yoy,official
+2026-12-24,5388,中磊,通信網路業,TWSE,09:48,106.75,107.5,5.39,72262.0,2.1,2.3,False,5,False,False,95.0,3,False,,55.0,False
+2026-12-24,6470,宇智,通信網路業,TPEX,09:48,53.5,53.5,9.86,991.0,9.1,9.7,False,4,True,False,,3,True,09:48,94.0,True
+2026-12-24,6884,海柏特,資訊服務業,TPEX,09:48,38.3,38.3,9.9,609.0,7.6,8.1,False,1,True,False,,2,True,09:48,60.0,True
+2026-12-24,6910,德鴻,數位雲端,TPEX,09:48,33.75,28.25,-9.46,2855.0,4.9,5.2,False,0,False,False,92.0,1,False,,5.0,False
+2026-12-24,7547,碩網,數位雲端,TPEX,09:48,80.9,70.6,-5.36,5755.0,7.0,7.5,False,0,False,False,96.0,1,False,,-5.0,False
+2026-12-24,9802,鈺齊-KY,運動休閒,TWSE,09:48,68.55,68.8,6.17,1395.0,3.8,4.0,False,0,True,False,78.0,6,False,,35.0,True
+2026-12-24,5353,台林,通信網路業,TPEX,09:56,34.78,33.12,4.31,5517.0,9.6,10.3,False,4,False,False,89.0,3,False,,37.0,False
+2026-12-24,6922,宸曜,電腦及週邊設備業,TPEX,09:56,262.5,266.0,9.92,2175.0,3.4,3.6,False,1,True,True,95.0,7,True,13:19,109.0,True
+2026-12-24,6423,億而得,半導體業,TPEX,10:16,125.0,114.5,-4.58,3135.0,4.0,4.3,False,0,False,False,96.0,16,False,,100.0,False
+2026-12-24,8477,創業家,數位雲端,TPEX,10:16,18.02,16.8,1.82,446.0,4.8,5.2,False,0,False,False,,1,False,,289.0,False
+2026-12-24,4174,浩鼎,生技醫療業,TPEX,10:29,160.0,160.0,9.97,5779.0,4.9,5.3,False,5,True,True,99.0,4,True,11:06,8.0,False
+2026-12-24,3158,嘉實,資訊服務業,TPEX,13:09,101.0,101.0,9.66,301.0,6.9,7.4,False,1,True,False,,2,True,10:09,36.0,False
