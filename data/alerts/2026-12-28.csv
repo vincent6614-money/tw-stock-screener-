@@ -1,0 +1,11 @@
+date,code,name,industry,market,first_time,first_price,last_price,last_chg,vol_lots,vol_x,proj_x,watch,peers,still_hit,tpl,rs,group_rank,locked,lock_since,rev_yoy,official
+2026-12-28,4106,雃博,生技醫療業,TWSE,09:53,27.7,26.5,2.32,2052.0,11.2,12.3,False,5,False,False,88.0,3,False,,2.0,False
+2026-12-28,4153,鈺緯,生技醫療業,TPEX,09:53,35.4,36.45,9.95,906.0,61.3,67.2,False,4,True,False,,3,True,11:19,42.0,False
+2026-12-28,4174,浩鼎,生技醫療業,TPEX,09:53,176.0,176.0,10.0,5431.0,2.5,2.7,False,5,False,True,99.0,3,True,12:58,8.0,False
+2026-12-28,6416,瑞祺電通,通信網路業,TWSE,09:53,187.75,194.5,9.89,18796.0,1.7,1.8,False,3,False,True,97.0,2,True,10:57,62.0,False
+2026-12-28,6470,宇智,通信網路業,TPEX,09:53,58.7,57.85,8.13,3814.0,12.4,13.6,False,2,True,False,,2,False,,94.0,False
+2026-12-28,9935,慶豐富,居家生活,TWSE,09:53,21.4,21.95,8.4,1661.0,13.5,14.7,False,0,True,False,89.0,20,False,,9.0,False
+2026-12-28,5353,台林,通信網路業,TPEX,10:04,38.25,38.25,9.91,7958.0,4.6,5.1,False,2,True,False,93.0,2,True,10:04,37.0,False
+2026-12-28,6516,勤崴國際,資訊服務業,TPEX,10:04,60.15,58.05,0.96,406.0,6.1,6.7,False,0,False,False,,5,False,,-25.0,False
+2026-12-28,4540,全球傳動,電機機械,TWSE,10:13,74.15,72.35,6.24,39929.0,2.2,2.4,False,2,False,False,91.0,8,False,,18.0,False
+2026-12-28,4160,訊聯基因,生技醫療業,TPEX,10:57,41.5,41.5,9.93,460.0,4.1,4.4,False,4,True,False,,3,True,10:57,17.0,False
