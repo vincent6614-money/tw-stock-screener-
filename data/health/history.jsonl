@@ -107,3 +107,4 @@
 {"checked_at": "2026-12-28T09:52:40+0800", "slot": "am", "trading_day": "2026-12-24", "bad": [], "dispatched": [], "cron": ["盤中監控今天 08:40 沒叫到（由 GitHub 備援排程 09:52 啟動）", "每日資料 12-24 15:20 那班沒叫到"], "repo_mb": 610.1, "failed_runs": []}
 {"checked_at": "2026-12-28T13:31:48+0800", "slot": "pm", "trading_day": "2026-12-24", "bad": [], "dispatched": [], "cron": ["盤中監控今天 08:40 沒叫到（由 GitHub 備援排程 09:52 啟動）", "每日資料 12-24 15:20 那班沒叫到"], "repo_mb": 610.1, "failed_runs": []}
 {"checked_at": "2026-12-29T10:57:50+0800", "slot": "am", "trading_day": "2026-12-28", "bad": [], "dispatched": [], "cron": ["盤中監控今天 08:40 沒叫到（由 GitHub 備援排程 10:57 啟動）", "每日資料 12-28 15:20 那班沒叫到"], "repo_mb": 614.4, "failed_runs": []}
+{"checked_at": "2026-12-29T13:31:27+0800", "slot": "pm", "trading_day": "2026-12-28", "bad": [], "dispatched": [], "cron": ["盤中監控今天 08:40 沒叫到（由 GitHub 備援排程 10:57 啟動）", "每日資料 12-28 15:20 那班沒叫到"], "repo_mb": 614.4, "failed_runs": []}
